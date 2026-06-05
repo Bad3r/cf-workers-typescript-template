@@ -36,7 +36,7 @@
   },
   "homepage": "https://github.com/GregBrimble/repositoryname#readme",
   "devDependencies": {
-    "@cloudflare/wrangler": "1.12.3",
+    "@cloudflare/wrangler": "1.21.0",
     "cross-fetch": "3.0.6",
     "husky": "4.3.7",
     "lerna": "3.22.1",
